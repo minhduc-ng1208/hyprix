@@ -9,7 +9,7 @@ Harbor `BaseAgent` harness (`vnpt_harness.agent:VNPTAgent`) điều khiển 3 m�
 - `openai>=1.50.0`
 - `pillow>=10.0.0`
 
-## Chạy ở Vòng 1 (Public)
+## Round 1 (Test the limit)
 
 Cài editable vào virtualenv của starter kit (đứng trong `vnptai-track2-kit-public-100/kit`):
 
@@ -27,7 +27,7 @@ track2 batch run --batch-id b0001 --agent-import-path vnpt_harness.agent:VNPTAge
 track2 submit pack b0001
 ```
 
-## Đóng gói & tự kiểm ở Vòng 2 (WSL / Linux)
+## Round 2 (Private Test)
 
 Dựng image từ mã nguồn trong `code.zip`:
 
