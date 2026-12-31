@@ -1,0 +1,20 @@
+# Exclude secrets, kits, virtualenvs, caches, and archives from Docker build context
+api-keys.json
+.env*
+*.env
+vnptai-track2-kit-public-100/
+.venv/
+.pytest_cache/
+.superpowers/
+.agents/
+docs/
+tests/
+scripts/
+*.zip
+*.tar.gz
+*.pdf
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+eval_report.json

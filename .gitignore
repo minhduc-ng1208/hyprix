@@ -1,0 +1,22 @@
+# Secrets — never commit
+api-keys.json
+.env*
+*.env
+
+# BTC kit & large artifacts (not ours to version)
+vnptai-track2-kit-public-100/
+*.zip
+*.tar.gz
+*.pdf
+!bao_cao_ky_thuat.pdf
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Agent scratch
+.superpowers/
+eval_report.json
